@@ -1,5 +1,8 @@
 # Cordova NSUserDefaults Plugin for App Groups
 
+> [!NOTE]
+> **This plugin is not maintained.** It is still available on npm, but it will not receive updates, fixes or support.
+
 ## Description
 
 If you like to share some variables between your main app and an share extension, you need to save your variables in a NSUserDefaults container. The NSUserData container can be shared between your both apps and hold all the data you want to transfer.
